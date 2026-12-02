@@ -13,12 +13,11 @@ set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:-$PWD}"
 source .venv/bin/activate
 
-# FOLD="${FOLD:-0}"
 FOLD="${SLURM_ARRAY_TASK_ID:-0}"
 RANK="${RANK:-8}"
 ALPHA="${ALPHA:-16}"
 LEARNING_RATE="${LEARNING_RATE:-2e-4}"
-EPOCHS="${EPOCHS:-1}"
+EPOCHS="${EPOCHS:-3}"
 TRAIN_BATCH_SIZE="${TRAIN_BATCH_SIZE:-16}"
 
 MODEL="qwen-0.5b-instruct"
