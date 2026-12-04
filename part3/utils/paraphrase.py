@@ -72,70 +72,95 @@ if __name__ == "__main__":
     args.add_argument("--fold", type=int, default=0)
     args.add_argument("--input_path", type=str, default="/home/eilia/nlp1/part3/data/cross_validation_sets.pkl")
     args.add_argument("--output_path", type=str, default="/home/eilia/nlp1/part3/data/paraphrases")
-    args.add_argument("--lex_diversity", type=int, default=40)
+    # One or more lexical diversity levels; the paraphraser is loaded once and reused for all of them.
+    args.add_argument("--lex_diversity", type=int, nargs="+", default=[40])
     args.add_argument("--order_diversity", type=int, default=20)
     args.add_argument("--top_p", type=float, default=0.75)
     args.add_argument("--top_k", type=int, default=None)
     args.add_argument("--max_length", type=int, default=512)
     args.add_argument("--do_sample", type=bool, default=True)
     args.add_argument("--num_samples_per_class", type=int, default=100)
+    # Skip very short SST-2 fragments (e.g. "to call this film a lump of coal"), which paraphrase poorly.
+    args.add_argument("--min_words", type=int, default=0)
+    # If set, outputs go to <output_path>/<model>/lex{L}_order{O}/<fold>/ so levels don't overwrite each other.
+    # Without it, the original layout <output_path>/<model>/<fold>/ is kept (single level only).
+    args.add_argument("--per_level_dirs", action="store_true")
     args.add_argument("--seed", type=int, default=42)
     args = args.parse_args()
 
-    output_path = os.path.join(args.output_path, args.paraphrase_model, str(args.fold))
-    os.makedirs(output_path, exist_ok=True)
+    if not args.per_level_dirs and len(args.lex_diversity) > 1:
+        raise ValueError("Use --per_level_dirs when passing more than one --lex_diversity value")
+
+    # Load cross validation sets
+    with open(args.input_path, "rb") as f:
+        sets = pickle.load(f)
+    set_validation = sets[0][args.fold]["validation"]
+
+    # Sample the originals once, so every diversity level paraphrases the same sentences.
+    random.seed(args.seed)
+    sampled = []
+    for label in sorted(set(label for _, label in set_validation)):
+        idx_class = [idx for idx, (sentence, l) in enumerate(set_validation)
+                     if l == label and len(sentence.split()) >= args.min_words]
+        sampled.extend(random.sample(idx_class, args.num_samples_per_class))
+
+    base_dir = os.path.join(args.output_path, args.paraphrase_model)
+
+    # The unparaphrased originals, in the same layout, as the reference condition for accuracy/consistency.
+    if args.per_level_dirs:
+        orig_dir = os.path.join(base_dir, "original", str(args.fold))
+        os.makedirs(orig_dir, exist_ok=True)
+        with open(f"{orig_dir}/paraphrases_for_generation.pkl", "wb") as f:
+            pickle.dump([set_validation[idx] for idx in sampled], f)
+        with open(f"{orig_dir}/paraphrases.json", "w") as f:
+            json.dump([{"sentence": set_validation[idx][0], "paraphrased_sentence": set_validation[idx][0],
+                        "label": set_validation[idx][1], "original_order_idx": idx} for idx in sampled], f)
 
     if args.paraphrase_model == "DipperParaphraser":
         dp = DipperParaphraser()
     else:
         raise ValueError(f"Paraphrase model {args.paraphrase_model} not supported")
 
-    # Load cross validation sets
-    with open(args.input_path, "rb") as f:
-        sets = pickle.load(f)
+    for lex in args.lex_diversity:
+        if args.per_level_dirs:
+            output_path = os.path.join(base_dir, f"lex{lex}_order{args.order_diversity}", str(args.fold))
+        else:
+            output_path = os.path.join(base_dir, str(args.fold))
+        os.makedirs(output_path, exist_ok=True)
 
-    set_validation = sets[0][args.fold]["validation"]
-    paraphrases = []
-    gen_text = []
-
-    #Sample 100 sentences from each class for the purposes of this analysis
-    unique_labels = set(label for sentence, label in set_validation)
-    random.seed(args.seed)
-    
-    for label in unique_labels:
-        #We are sampling num_samples_per_class sentences from each class to paraphrase, for our ablation study.
-        idx_class = [idx for idx, (sentence, l) in enumerate(set_validation) if l == label]
-        idx_class_sampled = random.sample(idx_class, args.num_samples_per_class)
-        
-        for idx in idx_class_sampled:
-            sentence = set_validation[idx][0]
-            label = set_validation[idx][1]
-            paraphrased_text = dp.paraphrase(sentence, lex_diversity=args.lex_diversity, order_diversity=args.order_diversity, do_sample=args.do_sample, top_p=args.top_p, top_k=args.top_k, max_length=args.max_length)        
+        paraphrases = []
+        gen_text = []
+        for idx in sampled:
+            sentence, label = set_validation[idx]
+            paraphrased_text = dp.paraphrase(sentence, lex_diversity=lex, order_diversity=args.order_diversity, do_sample=args.do_sample, top_p=args.top_p, top_k=args.top_k, max_length=args.max_length)
             paraphrases.append({"sentence": sentence, "paraphrased_sentence": paraphrased_text, "label": label, "original_order_idx": idx})
             gen_text.append((paraphrased_text, label))
-            
+
             if len(paraphrases) % 100 == 0:
+                print(f"lex={lex}: {len(paraphrases)}/{len(sampled)}", flush=True)
                 with open(f"{output_path}/paraphrases.json", "w") as f:
                     json.dump(paraphrases, f)
                 with open(f"{output_path}/paraphrases_for_generation.pkl", "wb") as f:
                     pickle.dump(gen_text, f)
-    
-    with open(f"{output_path}/paraphrases.json", "w") as f:
-        json.dump(paraphrases, f)
-    with open(f"{output_path}/paraphrases_for_generation.pkl", "wb") as f:
-        pickle.dump(gen_text, f)
 
-    #Save experiments metadata
-    metadata = {
-        "paraphrase_model": args.paraphrase_model,
-        "fold": args.fold,
-        "lex_diversity": args.lex_diversity,
-        "order_diversity": args.order_diversity,
-        "top_p": args.top_p,
-        "top_k": args.top_k,
-        "max_length": args.max_length,
-        "do_sample": args.do_sample,
-        "num_samples_per_class": args.num_samples_per_class
-    }
-    with open(f"{output_path}/metadata.json", "w") as f:
-        json.dump(metadata, f)
+        with open(f"{output_path}/paraphrases.json", "w") as f:
+            json.dump(paraphrases, f)
+        with open(f"{output_path}/paraphrases_for_generation.pkl", "wb") as f:
+            pickle.dump(gen_text, f)
+
+        #Save experiments metadata
+        metadata = {
+            "paraphrase_model": args.paraphrase_model,
+            "fold": args.fold,
+            "lex_diversity": lex,
+            "order_diversity": args.order_diversity,
+            "top_p": args.top_p,
+            "top_k": args.top_k,
+            "max_length": args.max_length,
+            "do_sample": args.do_sample,
+            "num_samples_per_class": args.num_samples_per_class,
+            "min_words": args.min_words,
+            "seed": args.seed,
+        }
+        with open(f"{output_path}/metadata.json", "w") as f:
+            json.dump(metadata, f)
