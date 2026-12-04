@@ -237,6 +237,12 @@ if __name__ == "__main__":
             Pay attention to negation, sarcasm and contrast (e.g. 'but'), which can flip the sentiment. 
             The options are: {options}. 
             Just respond with {answer}.""",
+        "ood": f"""You are an expert annotator of sentiment on social media. 
+                    You will be given a short tweet or social media post. 
+                    Decide whether the overall sentiment expressed in the post is negative, neutral, or positive. 
+                    Pay attention to sarcasm, slang, hashtags, emojis, and contrast (e.g. 'but'), which can flip the sentiment. 
+                    The options are: {options}. 
+                    Just respond with {answer}.""",
     }
     instruction = instructions[args.instruction]
     if args.instruction_type == "few-shot":

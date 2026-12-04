@@ -25,7 +25,7 @@ OUT_BASE="part3/predictions/ood/tweeteval/base-0-shot"
 OUT_FT="part3/predictions/ood/tweeteval/${RUN_NAME}"
 mkdir -p "${OUT_BASE}" "${OUT_FT}"
 
-COMMON=(--instruction_type 0-shot --instruction tutorial --framing label --decoding greedy
+COMMON=(--instruction_type 0-shot --instruction ood --framing label --decoding greedy
         --input_path "${INPUT_PATH}" --batch_size 16)
 
 echo "OOD | base ${MODEL} 0-shot"
