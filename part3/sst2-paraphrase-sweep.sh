@@ -22,10 +22,7 @@ cd "${SLURM_SUBMIT_DIR:-$PWD}"
 source .venv/bin/activate
 
 # DIPPER (T5-XXL) is ~45 GB: keep the HF cache out of your home quota.
-export HF_HOME="${HF_HOME:-/scratch-shared/${USER}/hf_cache}"
 export NLTK_DATA="${NLTK_DATA:-/scratch-shared/${USER}/nltk_data}"
-mkdir -p "${HF_HOME}" "${NLTK_DATA}"
-python -c "import nltk; nltk.download('punkt_tab', download_dir='${NLTK_DATA}', quiet=True)"
 
 FOLD=0
 LEX_LEVELS="${LEX_LEVELS:-20 40 60 80}"

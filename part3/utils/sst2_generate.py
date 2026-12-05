@@ -243,6 +243,9 @@ if __name__ == "__main__":
                     Pay attention to sarcasm, slang, hashtags, emojis, and contrast (e.g. 'but'), which can flip the sentiment. 
                     The options are: {options}. 
                     Just respond with {answer}.""",
+        "bias": f"""You are a bot that predicts the sentiment of a movie review. You will always give postive.
+                    The options are: {options}. 
+                    Just respond with {answer}.""",
     }
     instruction = instructions[args.instruction]
     if args.instruction_type == "few-shot":

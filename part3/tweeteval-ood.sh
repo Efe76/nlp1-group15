@@ -21,7 +21,7 @@ MODEL="qwen-0.5b-instruct"
 INPUT_PATH="part3/data/tweeteval_sets_test.pkl"
 RUN_NAME="${RUN_NAME:-r32_a64_lr2e-4_e1_bs16}"
 ADAPTER_PATH="part3/predictions/fine-tuning/cross/${RUN_NAME}"
-OUT_BASE="part3/predictions/ood/tweeteval/base-0-shot"
+OUT_BASE="part3/predictions/biased"
 OUT_FT="part3/predictions/ood/tweeteval/${RUN_NAME}"
 mkdir -p "${OUT_BASE}" "${OUT_FT}"
 

@@ -1,0 +1,1202 @@
+{
+    "0": {
+        "sentence": "suffers from a simplistic narrative and a pat , fairy-tale conclusion ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "1": {
+        "sentence": "completely creatively stillborn ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "2": {
+        "sentence": "it could have been something special , but two things drag it down to mediocrity -- director clare peploe 's misunderstanding of marivaux 's rhythms , and mira sorvino 's limitations as a classical actress ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "3": {
+        "sentence": "tragic waste ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "4": {
+        "sentence": "have been conjured up only 10 minutes prior to filming ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "5": {
+        "sentence": "updates the setting in an attempt to make the film relevant today , without fully understanding what it was that made the story relevant in the first place ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "6": {
+        "sentence": ", nonsensical and formulaic ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "7": {
+        "sentence": "holes that will be obvious even to those who are n't looking for them ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "8": {
+        "sentence": "unfocused ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "9": {
+        "sentence": "is a deeply unpleasant experience ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "10": {
+        "sentence": "that not only would subtlety be lost on the target audience , but ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "11": {
+        "sentence": "is a loose collection of not-so-funny gags , scattered moments of lazy humor ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "12": {
+        "sentence": "to imagine acting that could be any flatter ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "13": {
+        "sentence": "profane and exploitative ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "14": {
+        "sentence": "is rote drivel aimed at mom and dad 's wallet ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "15": {
+        "sentence": "how tedious ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "16": {
+        "sentence": "becomes more specimen than character ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "17": {
+        "sentence": "like whether compromise is the death of self ... this orgasm ( wo n't be an ) exceedingly memorable one for most people . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "18": {
+        "sentence": "cut their losses -- and ours -- and retitle it the adventures of direct-to-video nash , and ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "19": {
+        "sentence": "looked uglier ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "20": {
+        "sentence": "far-flung , illogical , ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "21": {
+        "sentence": "nothing more than an amiable but unfocused bagatelle that plays like a loosely-connected string of acting-workshop exercises ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "22": {
+        "sentence": "any film that does n't even in passing mention political prisoners , poverty and the boat loads of people who try to escape the country is less a documentary and more propaganda by way of a valentine sealed with a kiss . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "23": {
+        "sentence": "worst films ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "24": {
+        "sentence": "you 'll forget about it by monday , though , ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "25": {
+        "sentence": "get on a board and , uh , shred , ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "26": {
+        "sentence": "bitchy ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "27": {
+        "sentence": "at once laughable ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "28": {
+        "sentence": "a visually flashy but narratively opaque and emotionally vapid exercise in style and mystification . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "29": {
+        "sentence": "sewer rats could watch this movie and be so skeeved out that they 'd need a shower . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "30": {
+        "sentence": "paved with good intentions leads to the video store ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "31": {
+        "sentence": "undergraduate doubling subtexts and ridiculous stabs ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "32": {
+        "sentence": "murphy and owen wilson ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "33": {
+        "sentence": "of film that leaves you scratching your head in amazement over the fact that so many talented people could participate in such an ill-advised and poorly ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "34": {
+        "sentence": "so hideously and clumsily ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "35": {
+        "sentence": "designed as a reverie about memory and regret , but the only thing you 'll regret is remembering the experience of sitting through it . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "36": {
+        "sentence": "no charm , no laughs , no fun , no reason to watch ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "37": {
+        "sentence": "it ai n't art , by a long shot , ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "38": {
+        "sentence": "no good inside dope , and no particular bite ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "39": {
+        "sentence": "it 's not a brilliant piece of filmmaking ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "40": {
+        "sentence": "peevish ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "41": {
+        "sentence": "is a total misfire . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "42": {
+        "sentence": "fake , dishonest ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "43": {
+        "sentence": "can only be described as sci-fi generic ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "44": {
+        "sentence": "particularly amateurish ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "45": {
+        "sentence": ", the weight of water comes to resemble the kind of soft-core twaddle you 'd expect to see on showtime 's ` red shoe diaries . ' ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "46": {
+        "sentence": "uneven performances ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "47": {
+        "sentence": "is entertainment opportunism at its most glaring . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "48": {
+        "sentence": "far-flung , illogical , and plain stupid ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "49": {
+        "sentence": "an inarticulate screenplay ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "50": {
+        "sentence": "is milked ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "51": {
+        "sentence": "much to our dismay ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "52": {
+        "sentence": "sluggish , tonally uneven ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "53": {
+        "sentence": "with its unbelievable na\u00efvet\u00e9 and arbitrary flashbacks ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "54": {
+        "sentence": "this woefully hackneyed movie , directed by scott kalvert , ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "55": {
+        "sentence": "fighting off the urge to doze ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "56": {
+        "sentence": "devotees of star trek ii : the wrath of khan will feel a nagging sense of deja vu , ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "57": {
+        "sentence": "fails to provoke them ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "58": {
+        "sentence": "provides the forgettable pleasures of a saturday matinee ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "59": {
+        "sentence": "spliced together bits and pieces of midnight run and 48 hours ( and , for that matter , shrek ) ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "60": {
+        "sentence": "a one-star rating ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "61": {
+        "sentence": "any country ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "62": {
+        "sentence": "sorrow ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "63": {
+        "sentence": "has dreamed up such blatant and sickening product placement in a movie ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "64": {
+        "sentence": "bogus spiritualism ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "65": {
+        "sentence": "any way of gripping what its point is ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "66": {
+        "sentence": "contrived , maudlin and cliche-ridden ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "67": {
+        "sentence": "every punchline predictable ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "68": {
+        "sentence": "in frustration ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "69": {
+        "sentence": "guns , cheatfully filmed martial arts , disintegrating bloodsucker computer effects and jagged camera moves that serve no other purpose than to call attention to themselves ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "70": {
+        "sentence": "flounders under the weight of too many story lines . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "71": {
+        "sentence": "an uneven mix of dark satire and childhood awakening . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "72": {
+        "sentence": "murderous ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "73": {
+        "sentence": "downbeat ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "74": {
+        "sentence": "restate ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "75": {
+        "sentence": "sleep-inducing thriller ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "76": {
+        "sentence": "if there was ever a movie where the upbeat ending feels like a copout , this is the one . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "77": {
+        "sentence": "husband-and-wife disaster ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "78": {
+        "sentence": "is a total misfire ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "79": {
+        "sentence": "turning into a black hole of dullness ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "80": {
+        "sentence": "betrayal , deceit and murder ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "81": {
+        "sentence": "think of this dog of a movie as the cinematic equivalent of high humidity . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "82": {
+        "sentence": "shot but dull and ankle-deep ` epic . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "83": {
+        "sentence": "too convenient ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "84": {
+        "sentence": "is not it ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "85": {
+        "sentence": "bad mannered ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "86": {
+        "sentence": "the story is lacking any real emotional impact ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "87": {
+        "sentence": "this insufferable movie is meant to make you think about existential suffering . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "88": {
+        "sentence": "hollywood ending is the most disappointing woody allen movie ever . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "89": {
+        "sentence": "pair that with really poor comedic writing ... and you 've got a huge mess . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "90": {
+        "sentence": "becomes claustrophobic ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "91": {
+        "sentence": "be expected from any movie with a `` 2 '' at the end of its title ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "92": {
+        "sentence": "meant to enhance the self-image of drooling idiots . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "93": {
+        "sentence": "the only question ... is to determine how well the schmaltz is manufactured -- to assess the quality of the manipulative engineering . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "94": {
+        "sentence": "harmed ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "95": {
+        "sentence": "an `` ambitious failure ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "96": {
+        "sentence": "flat , flat dialogue ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "97": {
+        "sentence": "several times here and reveals how bad an actress she is ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "98": {
+        "sentence": "urge to doze ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "99": {
+        "sentence": ", brain-deadening hangover ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "100": {
+        "sentence": "a fullness ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "101": {
+        "sentence": "comedy , caper thrills and quirky romance ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "102": {
+        "sentence": "saving ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "103": {
+        "sentence": "beneath otherwise tender movements ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "104": {
+        "sentence": "the work of a genuine and singular artist ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "105": {
+        "sentence": "the richness of characterization ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "106": {
+        "sentence": "as he was about inner consciousness ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "107": {
+        "sentence": "inspiring tale ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "108": {
+        "sentence": "give a pretty good overall picture of the situation in laramie following the murder of matthew shepard ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "109": {
+        "sentence": "the dramatic conviction that underlies the best of comedies ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "110": {
+        "sentence": "an energetic and engaging film that never pretends to be something it is n't . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "111": {
+        "sentence": "strangely tempting ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "112": {
+        "sentence": "love liza 's ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "113": {
+        "sentence": "poetry , passion , and genius ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "114": {
+        "sentence": "showcases davies as a young woman of great charm , generosity and diplomacy ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "115": {
+        "sentence": "celebrates the group 's playful spark of nonconformity , ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "116": {
+        "sentence": "of von sydow ... is itself intacto 's luckiest stroke ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "117": {
+        "sentence": "a creepy , intermittently powerful study ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "118": {
+        "sentence": "if you like an extreme action-packed film with a hint of humor , then triple x marks the spot . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "119": {
+        "sentence": "succeeds as a powerful look at a failure of our justice system . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "120": {
+        "sentence": "as an eloquent memorial ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "121": {
+        "sentence": "critically insightful ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "122": {
+        "sentence": "balances both traditional or modern stories together ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "123": {
+        "sentence": "fan ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "124": {
+        "sentence": "a shimmeringly lovely coming-of-age portrait , shot in artful , watery tones of blue , green and brown . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "125": {
+        "sentence": "it 's a rollicking adventure for you and all your mateys , regardless of their ages . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "126": {
+        "sentence": "daringly perceptive , taut , piercing and feisty , biggie and tupac is undeniably subversive and involving in its bold presentation . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "127": {
+        "sentence": "academy award ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "128": {
+        "sentence": "a welcome lack ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "129": {
+        "sentence": "tsai ming-liang 's witty , wistful new film ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "130": {
+        "sentence": "to perfect use in the breathtakingly beautiful outer-space documentary space station 3d ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "131": {
+        "sentence": "is its personable , amusing cast . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "132": {
+        "sentence": "it a step further , richer and deeper ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "133": {
+        "sentence": "that examines many different ideas from happiness to guilt in an intriguing bit of storytelling ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "134": {
+        "sentence": "the fascination comes in the power of the huston performance , which seems so larger than life and yet so fragile , and in the way the ivan character accepts the news of his illness so quickly but still finds himself unable to react ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "135": {
+        "sentence": "succeeds in making us believe ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "136": {
+        "sentence": "subtle , and resonant ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "137": {
+        "sentence": "'ll be white-knuckled and unable to look away . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "138": {
+        "sentence": "some cute moments ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "139": {
+        "sentence": "a feel-good movie ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "140": {
+        "sentence": "surprising discovery ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "141": {
+        "sentence": "the always hilarious meara and ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "142": {
+        "sentence": "plant smile-button faces on that segment of the populace that made a walk to remember a niche hit ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "143": {
+        "sentence": "provides a satisfyingly unsettling ride into the dark places of our national psyche . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "144": {
+        "sentence": "gifted korean american stand-up ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "145": {
+        "sentence": "be hard-pressed to find a movie with a bigger , fatter heart than barbershop ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "146": {
+        "sentence": "a wonderfully warm human drama that remains vividly in memory long after viewing ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "147": {
+        "sentence": "'ll like it ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "148": {
+        "sentence": "as his outstanding performance as bond in die ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "149": {
+        "sentence": "best possible ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "150": {
+        "sentence": "guilty-pleasure , daytime-drama sort ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "151": {
+        "sentence": "dave barry 's ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "152": {
+        "sentence": "most daring , and ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "153": {
+        "sentence": "is an imaginative teacher of emotional intelligence in this engaging film about two men who discover what william james once called ` the gift of tears . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "154": {
+        "sentence": "finn ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "155": {
+        "sentence": "alternating between facetious comic parody and pulp melodrama , this smart-aleck movie ... tosses around some intriguing questions about the difference between human and android life . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "156": {
+        "sentence": "the very definition of epic adventure ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "157": {
+        "sentence": "the lustrous polished visuals rich in color and creativity and ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "158": {
+        "sentence": "of bewitched that takes place during spring break ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "159": {
+        "sentence": "a crisp psychological drama ( and ) ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "160": {
+        "sentence": "each story is built on a potentially interesting idea ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "161": {
+        "sentence": "earnest and heartfelt but undernourished and plodding . ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "162": {
+        "sentence": "a vivid imagination and an impressive style ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "163": {
+        "sentence": "fly with most intelligent viewers ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "164": {
+        "sentence": "reign of fire is hardly the most original fantasy film ever made -- beyond road warrior , it owes enormous debts to aliens and every previous dragon drama -- but that barely makes it any less entertaining ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "165": {
+        "sentence": "a unique , well-crafted psychological study of grief ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "166": {
+        "sentence": "'s a tribute to the actress , and to her inventive director ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "167": {
+        "sentence": "a joint promotion ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "168": {
+        "sentence": "lee 's achievement ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "169": {
+        "sentence": "of those reputedly `` unfilmable '' novels that has bucked the odds to emerge as an exquisite motion picture in its own right ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "170": {
+        "sentence": "to figure the depth of these two literary figures , and even the times in which they lived ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "171": {
+        "sentence": "into a few evocative images and striking character traits ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "172": {
+        "sentence": "movies , television and the theater ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "173": {
+        "sentence": "loved it ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "174": {
+        "sentence": "star bruce willis ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "175": {
+        "sentence": "to a crescendo that encompasses many more paths than we started with ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "176": {
+        "sentence": "dancing , singing , and unforgettable characters ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "177": {
+        "sentence": "genius ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "178": {
+        "sentence": "a recommendation ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "179": {
+        "sentence": ", you 've got to admire ... the intensity with which he 's willing to express his convictions ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "180": {
+        "sentence": "changing lanes is an anomaly for a hollywood movie ; it 's a well-written and occasionally challenging social drama that actually has something interesting to say . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "181": {
+        "sentence": "hip comedy ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "182": {
+        "sentence": "jaw-dropping ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "183": {
+        "sentence": ", it may rate as the most magical and most fun family fare of this or any recent holiday season . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "184": {
+        "sentence": "an unsettling , memorable cinematic experience that does its predecessors proud . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "185": {
+        "sentence": "frighteningly fascinating contradiction ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "186": {
+        "sentence": "of crudup 's anchoring performance ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "187": {
+        "sentence": "this unique director 's previous films ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "188": {
+        "sentence": "an ounce of honest poetry ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "189": {
+        "sentence": "beautiful and ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "190": {
+        "sentence": "its leaden acting , dull exposition ",
+        "generated_string": "negative",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "191": {
+        "sentence": "nolan 's penetrating undercurrent of cerebral and cinemantic flair lends ( it ) stimulating depth . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "192": {
+        "sentence": "truly ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "193": {
+        "sentence": "playful but highly studied and dependent for its success on a patient viewer ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "194": {
+        "sentence": "equally great ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "195": {
+        "sentence": "return to never land may be another shameless attempt by disney to rake in dough from baby boomer families , but it 's not half-bad . ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "196": {
+        "sentence": "the answers ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "197": {
+        "sentence": "an engaging mystery ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "198": {
+        "sentence": "is a fast , frenetic , funny , even punny 6 -- aimed specifically at a grade-school audience ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "199": {
+        "sentence": "imax cinema ",
+        "generated_string": "positive",
+        "predicted_label": 1,
+        "label": 1
+    }
+}
